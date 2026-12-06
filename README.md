@@ -66,3 +66,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
 
 </div>
+
+## منصة منقب
+
+منصة عربية لاكتشاف المحتوى: أنمي ومدبلج وكتب وأخبار كاملة، منظمة بالأقسام واللغات مع بحث سريع وتشغيل مثبت قبل العرض.
+
+https://monqab.meftahapp.me/
